@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <EditTextPreference
+        android:key="base_url"
+        android:title="URL base JSON"
+        android:summary="Canvia la URL base dels fitxers JSON"
+        android:defaultValue="https://www.vidalibarraquer.net/android/sports/" />
+
+</PreferenceScreen>

@@ -1,0 +1,45 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Espaciadores invisibles -->
+    <EditTextPreference
+        android:key="space1"
+        android:title=""
+        android:enabled="false"
+        android:selectable="false" />
+
+    <EditTextPreference
+        android:key="space2"
+        android:title=""
+        android:enabled="false"
+        android:selectable="false" />
+
+    <EditTextPreference
+        android:key="space3"
+        android:title=""
+        android:enabled="false"
+        android:selectable="false" />
+
+    <!-- Preferencias reales -->
+    <EditTextPreference
+        android:key="nom"
+        android:title="Nom i Cognoms"
+        android:dialogTitle="Introdueix el teu nom" />
+
+    <MultiSelectListPreference
+        android:key="races"
+        android:title="Races preferides Star Wars"
+        android:entries="@array/races"
+        android:entryValues="@array/races" />
+
+    <SwitchPreference
+        android:key="noticies"
+        android:title="Notificació de notícies d'Star Wars"
+        android:defaultValue="false" />
+
+    <ListPreference
+        android:key="pelicula"
+        android:title="Pel·lícula d'Star Wars preferida"
+        android:entries="@array/peliculas"
+        android:entryValues="@array/peliculas" />
+
+</PreferenceScreen>

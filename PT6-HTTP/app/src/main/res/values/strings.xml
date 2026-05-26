@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Pt6_HTTP</string>
+
+    <string name="menu_settings">Preferencias</string>
+
+    <string name="error_no_internet">No hay conexión a Internet</string>
+    <string name="error_json">Error cargando datos</string>
+
+    <string name="titles_label">Títulos: </string>
+    <string name="stadium_label">Estadio: </string>
+
+    <string name="pref_title_base_url">URL base JSON</string>
+    <string name="pref_summary_base_url">Cambia la URL base de los ficheros JSON</string>
+</resources>

@@ -1,0 +1,45 @@
+<resources>
+
+    <string-array name="races">
+        <item>Ewok</item>
+        <item>GenDai</item>
+        <item>Genosià</item>
+        <item>Gorax</item>
+        <item>Gungan</item>
+        <item>Hutt</item>
+        <item>Jawa</item>
+        <item>Kel tor</item>
+        <item>Mandalorians</item>
+        <item>Massiff</item>
+        <item>Mon Calamari</item>
+        <item>Moradors de les sorres</item>
+        <item>Neimoidians</item>
+        <item>Porg</item>
+        <item>Quarren</item>
+        <item>Rakatan</item>
+        <item>Rancor</item>
+        <item>Teek</item>
+        <item>Sarlacc</item>
+        <item>Tauntaun</item>
+        <item>Ugnaught</item>
+        <item>Wampa</item>
+        <item>Weequay</item>
+        <item>Wookiee</item>
+        <item>Yuuzhan vong</item>
+        <item>Yuzzum</item>
+        <item>Zabrak</item>
+    </string-array>
+
+    <string-array name="peliculas">
+        <item>La Amenaça Fantasma</item>
+        <item>Atac dels Clons</item>
+        <item>La Venjança dels Sith</item>
+        <item>Una Nova Esperança</item>
+        <item>Imperi Contraataca</item>
+        <item>El Retorn del Jedi</item>
+        <item>El Despertar de la Força</item>
+        <item>Els Últims Jedi</item>
+        <item>Ascens de Skywalker</item>
+    </string-array>
+
+</resources>

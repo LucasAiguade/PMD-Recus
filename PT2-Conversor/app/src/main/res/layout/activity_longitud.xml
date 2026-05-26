@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/longitud"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LongitudActivity">
+
+    <EditText
+        android:id="@+id/textView_valor"
+        android:layout_width="409dp"
+        android:layout_height="75dp"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:inputType="numberDecimal"
+        android:text="0"
+        android:textSize="34sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rdGroup1" />
+
+    <TextView
+        android:id="@+id/textView_valor3"
+        android:layout_width="409dp"
+        android:layout_height="75dp"
+        android:layout_marginBottom="20dp"
+        android:enabled="false"
+        android:gravity="center"
+        android:text="0"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toTopOf="@+id/button_Calcular4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/textView_Titol2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Longitud"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.077" />
+
+    <Button
+        android:id="@+id/button_Calcular4"
+        android:layout_width="330dp"
+        android:layout_height="125dp"
+        android:enabled="false"
+        android:text="Calcular"
+        android:textSize="48sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView_valor2" />
+
+    <TextView
+        android:id="@+id/textView_"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona una unitat "
+        android:textSize="16sp"
+        app:layout_constraintBottom_toTopOf="@+id/rdGroup1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView_Titol2"
+        app:layout_constraintVertical_bias="0.765" />
+
+    <RadioGroup
+        android:id="@+id/rdGroup1"
+        android:layout_width="406dp"
+        android:layout_height="73dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/textView_valor3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView_Titol2"
+        app:layout_constraintVertical_bias="0.34">
+
+        <RadioButton
+            android:id="@+id/radioButton_km"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Km" />
+
+        <RadioButton
+            android:id="@+id/radioButton_milla"
+            android:layout_width="105dp"
+            android:layout_height="74dp"
+            android:text="Milla" />
+
+        <RadioButton
+            android:id="@+id/radioButton_iarda"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Iarda" />
+
+        <RadioButton
+            android:id="@+id/radioButton_polzada"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Polzada" />
+    </RadioGroup>
+
+    <RadioGroup
+        android:id="@+id/rdGroup2"
+        android:layout_width="408dp"
+        android:layout_height="77dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/textView_valor3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView_valor"
+        app:layout_constraintVertical_bias="0.725">
+
+        <RadioButton
+            android:id="@+id/radioButton_km2"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Km" />
+
+        <RadioButton
+            android:id="@+id/radioButton_milla2"
+            android:layout_width="118dp"
+            android:layout_height="77dp"
+            android:text="Milla" />
+
+        <RadioButton
+            android:id="@+id/radioButton_iarda2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Iarda" />
+
+        <RadioButton
+            android:id="@+id/radioButton_polzada2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Polzada" />
+    </RadioGroup>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
